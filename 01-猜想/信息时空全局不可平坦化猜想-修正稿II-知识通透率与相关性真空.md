@@ -139,13 +139,13 @@ $$
 \boxed{\;K_f(x;q)=\eta_f(x;q)^{2}\,\Delta\ln\eta_f(x;q)\;}
 $$
 
-**核对 3.8** $u=-\ln\eta_f$ 故 $\Delta u=-\Delta\ln\eta_f$，于是 $K=-e^{-2u}\Delta u=\eta_f^{2}\Delta\ln\eta_f$。**〔对应 C4〕** 这与 [04](知识空间几何/04-非欧知识空间.md) §5 中由密度构造的曲率**是同一个公式**：对 $g=\Omega^{2}\delta$，二维共形曲率恒为
+**核对 3.8** $u=-\ln\eta_f$ 故 $\Delta u=-\Delta\ln\eta_f$，于是 $K=-e^{-2u}\Delta u=\eta_f^{2}\Delta\ln\eta_f$。**〔对应 C4〕** 这与 [04](../02-建模方法/04-非欧知识空间.md) §5 中由密度构造的曲率**是同一个公式**：对 $g=\Omega^{2}\delta$，二维共形曲率恒为
 
 $$
 K=-\Omega^{-2}\Delta\ln\Omega ,
 $$
 
-此处 $\Omega=1/\eta_f$，[04](知识空间几何/04-非欧知识空间.md) 中 $\Omega=\rho^{1/d}$（$d=2$ 时即 $K=-\frac{1}{2\rho}\Delta\ln\rho$）。**两稿的密度与通透率由此可对照：令 $\rho=\eta^{-d}$，两个构造给出同一个度量。**
+此处 $\Omega=1/\eta_f$，[04](../02-建模方法/04-非欧知识空间.md) 中 $\Omega=\rho^{1/d}$（$d=2$ 时即 $K=-\frac{1}{2\rho}\Delta\ln\rho$）。**两稿的密度与通透率由此可对照：令 $\rho=\eta^{-d}$，两个构造给出同一个度量。**
 
 **注 3.9（这条公式的地位）**
 

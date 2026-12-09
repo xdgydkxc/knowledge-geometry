@@ -23,11 +23,14 @@ LINK = re.compile(r"\[[^\]]*\]\(([^)\s]+\.md(?:#[^)\s]*)?|[^)\s]+/)\)")
 TAG = re.compile(r"〔对应 (C\d+)〕")
 
 
+SKIP_DIRS = {".git", "tools", "node_modules"}
+
+
 def iter_docs():
-    for base in (ROOT, os.path.join(ROOT, "知识空间几何")):
-        if not os.path.isdir(base):
-            continue
-        for name in sorted(os.listdir(base)):
+    """递归扫描所有文稿（一个思路一个文件夹）。"""
+    for base, dirs, files in os.walk(ROOT):
+        dirs[:] = sorted(d for d in dirs if d not in SKIP_DIRS)
+        for name in sorted(files):
             if name.endswith(".md"):
                 yield os.path.join(base, name)
 
