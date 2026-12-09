@@ -19,7 +19,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MIN_TEXT = 25          # 去掉链接后至少保留的说明字符数
-LINK = re.compile(r"\[[^\]]*\]\(([^)\s]+)\)")
+LINK = re.compile(r"\[[^\]]*\]\(([^)\s]+\.md(?:#[^)\s]*)?|[^)\s]+/)\)")
 TAG = re.compile(r"〔对应 (C\d+)〕")
 
 
