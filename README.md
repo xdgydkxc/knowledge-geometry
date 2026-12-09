@@ -51,3 +51,7 @@
 1. **公式用 LaTeX 写**，显示式用 `$$`，行内用 `$`。
 2. **未证与已证分开标注**：每份文稿都把"定义 / 已证 / 经典结果 / 待研究"分开写；带"注"的段落是整理时补的说明，不是原论证的一部分。
 3. **量词是内容**：$\forall f\,\exists\mathcal D_f$ 与 $\exists\mathcal D\,\forall f$ 在本库中是两个不同的命题，改动量词顺序等于改动猜想。
+
+---
+
+**许可证**：[MIT](LICENSE)。引用请注明仓库地址；欢迎在 [Issues](https://github.com/xdgydkxc/knowledge-geometry/issues) 提出反例与批评。
