@@ -139,7 +139,7 @@ $$
 \boxed{\;K_f(x;q)=\eta_f(x;q)^{2}\,\Delta\ln\eta_f(x;q)\;}
 $$
 
-**核对 3.8** $u=-\ln\eta_f$ 故 $\Delta u=-\Delta\ln\eta_f$，于是 $K=-e^{-2u}\Delta u=\eta_f^{2}\Delta\ln\eta_f$。这与 04 中由密度构造的曲率同源：对 $g=\Omega^{2}\delta$，二维共形曲率恒为
+**核对 3.8** $u=-\ln\eta_f$ 故 $\Delta u=-\Delta\ln\eta_f$，于是 $K=-e^{-2u}\Delta u=\eta_f^{2}\Delta\ln\eta_f$。**〔对应 C4〕** 这与 [04](知识空间几何/04-非欧知识空间.md) §5 中由密度构造的曲率**是同一个公式**：对 $g=\Omega^{2}\delta$，二维共形曲率恒为
 
 $$
 K=-\Omega^{-2}\Delta\ln\Omega ,
